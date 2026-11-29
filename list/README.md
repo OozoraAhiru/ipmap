@@ -1,6 +1,6 @@
 # Blocklist Files
 
-**Last updated:** 2026-11-28 12:43 UTC
+**Last updated:** 2026-11-29 12:58 UTC
 
 | Files | Countries / Regions | IPv4 | IPv6 | Description |
 |-------|---------------------|:----:|:----:|-------------|
