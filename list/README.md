@@ -1,15 +1,15 @@
 # Blocklist Files
 
-**Last updated:** 2026-12-08 15:12 UTC
+**Last updated:** 2026-12-09 17:39 UTC
 
 | Files | Countries / Regions | IPv4 | IPv6 | Description |
 |-------|---------------------|:----:|:----:|-------------|
-| `CCP_v4.txt` `CCP_v6.txt` | CN, HK, MO | 12292 | 3031 | Chinese Communist Party direct control |
-| `Russian_v4.txt` `Russian_v6.txt` | RU, BY, KZ, AM, KG, TJ, MD | 13172 | 2639 | Russian sphere of influence (CSTO + Belarus) |
-| `Iran_v4.txt` `Iran_v6.txt` | IR, LB, YE, IQ | 2604 | 816 | Iranian axis of resistance proxy states |
-| `AxisOfEvil_v4.txt` `AxisOfEvil_v6.txt` | CN, HK, MO, RU, BY, KZ, AM, KG, TJ, MD, IR, LB, YE, IQ, KP | 28069 | 6486 | All state-actor threats combined (CCP + Russia + Iran + DPRK) |
-| `HackerTier1_v4.txt` `HackerTier1_v6.txt` | NG, RO, BR, UA | 18912 | 9880 | High-confidence cybercrime sources |
-| `HackerTier2_v4.txt` `HackerTier2_v6.txt` | IN, ID, VN, PK, BD | 20633 | 8883 | Significant cybercrime sources |
+| `CCP_v4.txt` `CCP_v6.txt` | CN, HK, MO | 12292 | 3032 | Chinese Communist Party direct control |
+| `Russian_v4.txt` `Russian_v6.txt` | RU, BY, KZ, AM, KG, TJ, MD | 13100 | 2617 | Russian sphere of influence (CSTO + Belarus) |
+| `Iran_v4.txt` `Iran_v6.txt` | IR, LB, YE, IQ | 2604 | 814 | Iranian axis of resistance proxy states |
+| `AxisOfEvil_v4.txt` `AxisOfEvil_v6.txt` | CN, HK, MO, RU, BY, KZ, AM, KG, TJ, MD, IR, LB, YE, IQ, KP | 27997 | 6463 | All state-actor threats combined (CCP + Russia + Iran + DPRK) |
+| `HackerTier1_v4.txt` `HackerTier1_v6.txt` | NG, RO, BR, UA | 18913 | 9882 | High-confidence cybercrime sources |
+| `HackerTier2_v4.txt` `HackerTier2_v6.txt` | IN, ID, VN, PK, BD | 20642 | 8892 | Significant cybercrime sources |
 | `HackerTier3_v4.txt` `HackerTier3_v6.txt` | TR, MA, DZ, MX | 3462 | 1295 | Moderate cybercrime sources |
 | `AsianScams_v4.txt` `AsianScams_v6.txt` | MM, KH, LA, PH | 1505 | 652 | Southeast Asian scam farm operations |
 
